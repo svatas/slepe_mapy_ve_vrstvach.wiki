@@ -7,6 +7,8 @@ Pokud budete chtít tyto skripty využít použijte následující postup :
 * vybráním nějaké zeměm a kliknutím na tlačítko **Export** ze stránky **[OSM Boundaries](https://wambachers-osm.website/boundaries/)** získáte ukázkový skript včetně tzv. **cliKey** ve tvaru **xxxxxxxx-xxxx-xxxx-xxxx--xxxxxxxxxxxx**.
 * ten pak použijte v níže uvedených skriptech.
 
+Bez zadaného cliKey nepůjde SVG soubory vygenerovat.
+
 **Česko**
 
 curl -f -o Czechia_all.zip --url 'https://wambachers-osm.website/boundaries/exportBoundaries?cliVersion=1.0&cliKey=xxxxxxxx-xxxx-xxxx-xxxx--xxxxxxxxxxxx&exportFormat=svg&exportLayout=levels&exportAreas=land&from_AL=2&to_AL=7&union=false&selected=51684'
