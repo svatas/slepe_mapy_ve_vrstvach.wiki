@@ -7,7 +7,7 @@ Pokud budete chtít tyto skripty využít použijte následující postup :
 * vybráním nějaké zeměm a kliknutím na tlačítko **Export** ze stránky **[OSM Boundaries](https://wambachers-osm.website/boundaries/)** získáte ukázkový skript včetně tzv. **cliKey** ve tvaru **xxxxxxxx-xxxx-xxxx-xxxx--xxxxxxxxxxxx**.
 * ten pak použijte v níže uvedených skriptech.
 
-Bez zadaného cliKey nepůjde SVG soubory vygenerovat.
+Bez zadaného cliKey nepůjde SVG soubory vygenerovat. Vygenerované ZIP soubory obsahují jednotlivé administrační vrstvy v SVG (např. v ČR je to vrstva s kraji či okresy apod.)
 
 **Česko**
 
